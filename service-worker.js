@@ -1,4 +1,4 @@
-const CACHE='palabra-v2';
+const CACHE='palabra-v3';
 const ASSETS=['./','./index.html','./manifest.webmanifest','./palabra-icon.svg'];
 self.addEventListener('install',event=>{
   event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(ASSETS)).then(()=>self.skipWaiting()));
