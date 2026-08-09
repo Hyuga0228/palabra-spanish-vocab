@@ -1,0 +1,20 @@
+{
+  "name": "¡Palabra! スペイン語単語帳",
+  "short_name": "¡Palabra!",
+  "description": "発音と一緒に学べる、初級スペイン語単語帳",
+  "lang": "ja",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#fff8ed",
+  "theme_color": "#e54b3d",
+  "icons": [
+    {
+      "src": "palabra-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

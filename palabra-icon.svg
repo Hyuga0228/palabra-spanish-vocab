@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#fff5df"/>
+  <circle cx="402" cy="99" r="63" fill="#f5b82e"/>
+  <path d="M99 88h256c37 0 67 30 67 67v202c0 37-30 67-67 67H157c-37 0-67-30-67-67V97c0-5 4-9 9-9z" fill="#e54b3d"/>
+  <path d="M90 335c0 49 40 89 89 89H90z" fill="#b93228"/>
+  <text x="256" y="325" text-anchor="middle" fill="white" font-size="205" font-weight="800" font-family="Georgia,serif">¡P!</text>
+</svg>
